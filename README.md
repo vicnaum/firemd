@@ -1,6 +1,4 @@
-# firemd
-
-**Local Firecrawl → Markdown CLI**
+# firemd - Web pages to Markdown for AI agents
 
 Convert URLs to clean Markdown using a locally running [Firecrawl](https://github.com/mendableai/firecrawl) instance via Docker Compose.
 
